@@ -300,7 +300,6 @@ export class KokoQuestion {
 		'What food do you swear people only pretend to like?',
 		'In what movie did you like the bad guy more than the good guy?',
 		"What's your favorite short joke?",
-		"You're tired from the human race, so you decide to help an advanced alien civilization destroy the Earth, what tips would you give them?",
 		'What is the greatest comeback to a insult you’ve ever heard?',
 		"What's the dumbest way you've gotten a scar?",
 		'Steve Irwin has you pinned down in a headlock, what cool facts does he tell the audience about you and your habitat?',
